@@ -1,6 +1,6 @@
 using System;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     enum TokenType { Name, Value }
 
@@ -134,4 +134,3 @@ namespace CommandLine.Core
             return token.Tag == TokenType.Value;
         }
     }
-}

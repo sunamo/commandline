@@ -5,7 +5,7 @@ using System.Text;
 using CommandLine.Infrastructure;
 using CSharpx;
 
-namespace CommandLine.Text
+namespace CommandLine.Text;
 
     public class CopyrightInfo
     {
@@ -187,4 +187,3 @@ namespace CommandLine.Text
             return yearsPart.ToString();
         }
     }
-}

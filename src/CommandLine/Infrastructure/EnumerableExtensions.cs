@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace CommandLine.Infrastructure
+namespace CommandLine.Infrastructure;
 
     static class EnumerableExtensions
     {
@@ -63,4 +63,3 @@ namespace CommandLine.Infrastructure
             }
         }
     }
-}

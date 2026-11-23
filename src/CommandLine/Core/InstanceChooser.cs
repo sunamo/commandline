@@ -6,7 +6,7 @@ using CommandLine.Infrastructure;
 using CSharpx;
 using RailwaySharp.ErrorHandling;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class InstanceChooser
     {
@@ -127,4 +127,3 @@ namespace CommandLine.Core
             return new NotParsed<object>(TypeInfo.Create(typeof(NullInstance), types), errors);
         }
     }
-}

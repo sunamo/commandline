@@ -5,7 +5,7 @@ using CommandLine.Infrastructure;
 using CSharpx;
 using RailwaySharp.ErrorHandling;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class ValueMapper
     {
@@ -90,4 +90,3 @@ namespace CommandLine.Core
                 : Maybe.Nothing<Error>();
         }
     }
-}

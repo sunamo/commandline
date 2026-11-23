@@ -5,7 +5,7 @@ using System.Reflection;
 using CommandLine.Infrastructure;
 using CSharpx;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     enum SpecificationType
     {
@@ -135,4 +135,3 @@ namespace CommandLine.Core
             throw new InvalidOperationException();
         }
     }
-}

@@ -1,6 +1,6 @@
 using System;
 
-namespace CommandLine
+namespace CommandLine;
 
     //public sealed class VerbAttribute : Attribute
     public  class VerbAttribute : Attribute
@@ -68,4 +68,3 @@ namespace CommandLine
             get => isDefault;
         }
     }
-}

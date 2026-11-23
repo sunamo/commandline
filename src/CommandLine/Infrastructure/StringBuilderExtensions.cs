@@ -1,7 +1,7 @@
 using System;
 using System.Text;
 
-namespace CommandLine.Infrastructure
+namespace CommandLine.Infrastructure;
 
     static class StringBuilderExtensions
     {
@@ -146,4 +146,3 @@ namespace CommandLine.Infrastructure
                 && builder.ToString(builder.Length - s.Length, s.Length) == s;
         }
     }
-}

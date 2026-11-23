@@ -6,7 +6,7 @@ using CSharpx;
 using RailwaySharp.ErrorHandling;
 using System.Text.RegularExpressions;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class Tokenizer
     {
@@ -203,4 +203,3 @@ namespace CommandLine.Core
             }
         }
     }
-}

@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 
-namespace CommandLine.Text
+namespace CommandLine.Text;
 
     public abstract class SentenceBuilder
     {
@@ -206,4 +206,3 @@ namespace CommandLine.Text
             }
         }
     }
-}

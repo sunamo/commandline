@@ -4,7 +4,7 @@ using System.Linq;
 using CSharpx;
 using System.Reflection;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class SpecificationPropertyExtensions
     {
@@ -45,4 +45,3 @@ namespace CommandLine.Core
             return rules.SelectMany(rule => rule(specProps));
         }
     }
-}

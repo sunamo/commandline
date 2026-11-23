@@ -8,7 +8,7 @@ using System.Linq;
 using System.Text;
 using LinqEnumerable = System.Linq.Enumerable;
 
-namespace CSharpx
+namespace CSharpx;
 
     static class EnumerableExtensions
     {
@@ -454,4 +454,3 @@ namespace CSharpx
             }
         }
     }
-}

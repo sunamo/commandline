@@ -5,7 +5,7 @@ using System.Reflection;
 using CommandLine.Core;
 using CSharpx;
 
-namespace CommandLine.Infrastructure
+namespace CommandLine.Infrastructure;
 
     static class ReflectionHelper
     {
@@ -116,4 +116,3 @@ namespace CommandLine.Infrastructure
             return Enumerable.Empty<string>();
         }
     }
-}

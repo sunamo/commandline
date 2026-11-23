@@ -6,7 +6,7 @@ using CommandLine.Core;
 using CommandLine.Infrastructure;
 using CSharpx;
 
-namespace CommandLine
+namespace CommandLine;
 
     public class UnParserSettings
     {
@@ -267,4 +267,3 @@ namespace CommandLine
             return false;
         }
     }
-}

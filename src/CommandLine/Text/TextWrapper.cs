@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using CommandLine.Infrastructure;
 
-namespace CommandLine.Text
+namespace CommandLine.Text;
 
     /// A utility class to word-wrap and indent blocks of text
     /// </summary>
@@ -175,4 +175,3 @@ namespace CommandLine.Text
                 : str.Substring(0,n);
         }
     }
-}

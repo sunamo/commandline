@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 
-namespace CommandLine.Infrastructure
+namespace CommandLine.Infrastructure;
 
     public sealed class ReferenceEqualityComparer : IEqualityComparer, IEqualityComparer<object>
     {
@@ -18,4 +18,3 @@ namespace CommandLine.Infrastructure
             return RuntimeHelpers.GetHashCode(obj);
         }
     }
-}

@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace CommandLine
+namespace CommandLine;
 
     public sealed class TypeInfo
     {
@@ -214,4 +214,3 @@ namespace CommandLine
                 && Errors.SequenceEqual(other.Errors);
         }
     }
-}

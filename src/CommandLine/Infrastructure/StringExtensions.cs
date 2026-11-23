@@ -2,7 +2,7 @@ using System;
 using System.Globalization;
 using System.Text;
 
-namespace CommandLine.Infrastructure
+namespace CommandLine.Infrastructure;
 
     static class StringExtensions
     {
@@ -72,4 +72,3 @@ namespace CommandLine.Infrastructure
             return value.Equals("true", StringComparison.OrdinalIgnoreCase);
         }
     }
-}

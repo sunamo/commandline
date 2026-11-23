@@ -9,7 +9,7 @@ using System.Linq;
 using System.Reflection;
 using System.Text;
 
-namespace CommandLine.Text
+namespace CommandLine.Text;
 
     public struct ComparableOption
     {
@@ -1121,4 +1121,3 @@ namespace CommandLine.Text
 
 
     }
-}

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using CSharpx;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class TypeLookup
     {
@@ -29,4 +29,3 @@ namespace CommandLine.Core
 
         }
     }
-}

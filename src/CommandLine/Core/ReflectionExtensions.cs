@@ -8,7 +8,7 @@ using CommandLine.Infrastructure;
 using CommandLine.Text;
 using CSharpx;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class ReflectionExtensions
     {
@@ -227,4 +227,3 @@ namespace CommandLine.Core
             return ctor != null;
         }
     }
-}

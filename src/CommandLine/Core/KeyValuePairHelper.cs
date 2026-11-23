@@ -3,7 +3,7 @@ using CSharpx;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class KeyValuePairHelper
     {
@@ -38,4 +38,3 @@ namespace CommandLine.Core
             return new KeyValuePair<string, IEnumerable<string>>(value, values);
         }
     }
-}

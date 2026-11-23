@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     sealed class Verb
     {
@@ -63,4 +63,3 @@ namespace CommandLine.Core
                        type);
         }
     }
-}
