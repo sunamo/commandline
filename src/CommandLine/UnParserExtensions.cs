@@ -191,7 +191,7 @@ namespace CommandLine;
                     var e = ((IEnumerable)value).GetEnumerator();
                     while (e.MoveNext())
                         builder.Append(format(e.Current)).Append(sep);
-                    builderSH.TrimEndIfMatch(sep);
+                    builder.TrimEndIfMatch(sep);
                     break;
             }
             return builder.ToString();

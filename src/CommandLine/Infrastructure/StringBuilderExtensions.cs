@@ -93,7 +93,7 @@ namespace CommandLine.Infrastructure;
         public static StringBuilder TrimEndIfMatchWhen(this StringBuilder builder, bool condition, char c)
         {
             return condition
-                ? builderSH.TrimEndIfMatch(c)
+                ? builder.TrimEndIfMatch(c)
                 : builder;
         }
 
