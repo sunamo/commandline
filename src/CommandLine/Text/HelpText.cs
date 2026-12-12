@@ -9,7 +9,7 @@ using System.Linq;
 using System.Reflection;
 using System.Text;
 
-namespace CommandLine.Text
+namespace CommandLine.Text;
 
     public struct ComparableOption
     {
@@ -523,7 +523,7 @@ namespace CommandLine.Text
         /// <returns>Updated <see cref="CommandLine.Text.HelpText"/> instance.</returns>
         public HelpText AddPreOptionsText(string text)
         {
-            var lines = textSH.Split(new[] { Environment.NewLine }, StringSplitOptions.None);
+            var lines = text.Split(new[] { Environment.NewLine }, StringSplitOptions.None);
             lines.ForEach(line => AddPreOptionsLine(line));
             return this;
         }
@@ -535,7 +535,7 @@ namespace CommandLine.Text
         /// <returns>Updated <see cref="CommandLine.Text.HelpText"/> instance.</returns>
         public HelpText AddPostOptionsText(string text)
         {
-            var lines = textSH.Split(new[] { Environment.NewLine }, StringSplitOptions.None);
+            var lines = text.Split(new[] { Environment.NewLine }, StringSplitOptions.None);
             lines.ForEach(line => AddPostOptionsLine(line));
             return this;
         }
@@ -664,7 +664,7 @@ namespace CommandLine.Text
             if (mutuallyErrs.Length > 0)
             {
                 var lines = mutuallyErrs
-                    SH.Split(new[] { Environment.NewLine }, StringSplitOptions.None);
+                    .Split(new[] { Environment.NewLine }, StringSplitOptions.None);
                 foreach (var line in lines)
                     yield return line;
             }
@@ -797,7 +797,7 @@ namespace CommandLine.Text
                 throw new ArgumentOutOfRangeException(nameof(value));
             }
 
-            value = valueSH.TrimEnd();
+            value = value.TrimEnd();
 
             builder.AppendWhen(builder.Length > 0, Environment.NewLine);
             builder.Append(TextWrapper.WrapAndIndentText(value, 0, maximumLength));
@@ -952,7 +952,7 @@ namespace CommandLine.Text
                     it => it.Append(AddValueName(maxLength, (ValueSpecification)specification)));
 
             optionsHelp
-                .Append(name.Length < maxLength ? name.ToString()SH.PadRight(maxLength) : name.ToString())
+                .Append(name.Length < maxLength ? name.ToString().PadRight(maxLength) : name.ToString())
                 .Append(OptionToHelpTextSeparatorWidth.Spaces());
 
             var optionHelpText = specification.HelpText;
@@ -1121,4 +1121,3 @@ namespace CommandLine.Text
 
 
     }
-}

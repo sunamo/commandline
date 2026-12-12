@@ -1,7 +1,7 @@
 using System;
 using CommandLine.Core;
 
-namespace CommandLine
+namespace CommandLine;
 
     public sealed class NameInfo : IEquatable<NameInfo>
     {
@@ -93,4 +93,3 @@ namespace CommandLine
             return ShortName.Equals(other.ShortName) && LongName.Equals(other.LongName);
         }
     }
-}

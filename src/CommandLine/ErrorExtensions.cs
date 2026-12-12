@@ -3,7 +3,7 @@ using System.Linq;
 using CommandLine.Core;
 using CommandLine.Infrastructure;
 
-namespace CommandLine
+namespace CommandLine;
 
     static class ErrorExtensions
     {
@@ -23,4 +23,3 @@ namespace CommandLine
         }
        
     }
-}

@@ -4,7 +4,7 @@ using System.Linq;
 using CommandLine.Infrastructure;
 using CSharpx;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class TokenPartitioner
     {
@@ -34,4 +34,3 @@ namespace CommandLine.Core
                 errors);
         }
     }
-}

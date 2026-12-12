@@ -2,7 +2,7 @@ using System;
 using CommandLine.Core;
 using Microsoft.FSharp.Core;
 
-namespace CommandLine.Infrastructure
+namespace CommandLine.Infrastructure;
 
     static class FSharpOptionHelper
     {
@@ -44,4 +44,3 @@ namespace CommandLine.Infrastructure
                     "get_IsSome", value);
         }
     }
-}

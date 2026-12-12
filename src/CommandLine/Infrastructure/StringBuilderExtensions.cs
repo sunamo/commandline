@@ -1,7 +1,7 @@
 using System;
 using System.Text;
 
-namespace CommandLine.Infrastructure
+namespace CommandLine.Infrastructure;
 
     static class StringBuilderExtensions
     {
@@ -93,7 +93,7 @@ namespace CommandLine.Infrastructure
         public static StringBuilder TrimEndIfMatchWhen(this StringBuilder builder, bool condition, char c)
         {
             return condition
-                ? builderSH.TrimEndIfMatch(c)
+                ? builder.TrimEndIfMatch(c)
                 : builder;
         }
 
@@ -146,4 +146,3 @@ namespace CommandLine.Infrastructure
                 && builder.ToString(builder.Length - s.Length, s.Length) == s;
         }
     }
-}

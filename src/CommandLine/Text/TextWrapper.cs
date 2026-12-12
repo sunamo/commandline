@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using CommandLine.Infrastructure;
 
-namespace CommandLine.Text
+namespace CommandLine.Text;
 
     /// A utility class to word-wrap and indent blocks of text
     /// </summary>
@@ -19,7 +19,7 @@ namespace CommandLine.Text
             //_runtime_ and may not match the line-break style that was compiled in
             lines = input
                 .Replace("\r","")
-                SH.Split(new[] {'\n'}, StringSplitOptions.None);
+                .Split(new[] {'\n'}, StringSplitOptions.None);
         }
 
         /// <summary>
@@ -105,7 +105,7 @@ namespace CommandLine.Text
                     new List<StringBuilder>(),
                     (lineList, word) => AddWordToLastLineOrCreateNewLineIfNecessary(lineList, word, columnWidth)
                 )
-                .Select(builder => currentIndentLevel.Spaces()+builder.ToString()SH.TrimEnd())
+                .Select(builder => currentIndentLevel.Spaces()+builder.ToString().TrimEnd())
                 .ToArray();
         }
 
@@ -175,4 +175,3 @@ namespace CommandLine.Text
                 : str.Substring(0,n);
         }
     }
-}

@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace CommandLine
+namespace CommandLine;
 
     public enum ErrorType
     {
@@ -604,4 +604,3 @@ namespace CommandLine
             : base(ErrorType.MultipleDefaultVerbsError)
         { }
     }
-}

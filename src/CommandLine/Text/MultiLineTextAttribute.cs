@@ -2,7 +2,7 @@ using System;
 using System.Text;
 using System.Linq;
 
-namespace CommandLine.Text
+namespace CommandLine.Text;
 
     public abstract class MultilineTextAttribute : Attribute
     {
@@ -171,4 +171,3 @@ namespace CommandLine.Text
             return index + 1;
         }
     }
-}

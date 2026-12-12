@@ -7,7 +7,7 @@ using CSharpx;
 using RailwaySharp.ErrorHandling;
 using System.Reflection;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class TypeConverter
     {
@@ -134,4 +134,3 @@ namespace CommandLine.Core
             throw new FormatException();
         }
     }
-}

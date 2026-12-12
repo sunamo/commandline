@@ -5,7 +5,7 @@ using System.Text;
 using CommandLine.Infrastructure;
 using CSharpx;
 
-namespace CommandLine.Text
+namespace CommandLine.Text;
 
     public class HeadingInfo
     {
@@ -129,4 +129,3 @@ namespace CommandLine.Text
             WriteMessage(message, Console.Error);
         }
     }
-}

@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace CommandLine.Text
+namespace CommandLine.Text;
 
     public sealed class Example : IEquatable<Example>
     {
@@ -124,4 +124,3 @@ namespace CommandLine.Text
                 : new[] { new UnParserSettings { Consumed = true } };
         }
     }
-}

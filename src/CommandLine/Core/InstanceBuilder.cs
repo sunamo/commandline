@@ -7,7 +7,7 @@ using CSharpx;
 using RailwaySharp.ErrorHandling;
 using System.Reflection;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class InstanceBuilder
     {
@@ -202,4 +202,3 @@ namespace CommandLine.Core
         }
 
     }
-}

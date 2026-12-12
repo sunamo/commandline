@@ -6,7 +6,7 @@ using CommandLine.Core;
 using CommandLine.Infrastructure;
 using CSharpx;
 
-namespace CommandLine
+namespace CommandLine;
 
     public class UnParserSettings
     {
@@ -191,7 +191,7 @@ namespace CommandLine
                     var e = ((IEnumerable)value).GetEnumerator();
                     while (e.MoveNext())
                         builder.Append(format(e.Current)).Append(sep);
-                    builderSH.TrimEndIfMatch(sep);
+                    builder.TrimEndIfMatch(sep);
                     break;
             }
             return builder.ToString();
@@ -267,4 +267,3 @@ namespace CommandLine
             return false;
         }
     }
-}

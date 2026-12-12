@@ -4,7 +4,7 @@ using System.Linq;
 using CommandLine.Infrastructure;
 using CSharpx;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class Sequence
     {
@@ -38,4 +38,3 @@ namespace CommandLine.Core
             return new Token[] { };
         }
     }
-}

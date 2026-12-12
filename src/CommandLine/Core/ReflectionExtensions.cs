@@ -8,7 +8,7 @@ using CommandLine.Infrastructure;
 using CommandLine.Text;
 using CSharpx;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class ReflectionExtensions
     {
@@ -122,13 +122,13 @@ namespace CommandLine.Core
             var e = Expression.Lambda<Func<object>>(
                 Expression.Convert(
                     Expression.Default(type),
-                    typeof));
+                    typeof(object)));
             return e.Compile()();
         }
 
         public static bool IsMutable(this Type type)
         {
-            if(type == typeof)
+            if(type == typeof(object))
                 return true;
 
             // Find all inherited defined properties and fields on the type
@@ -227,4 +227,3 @@ namespace CommandLine.Core
             return ctor != null;
         }
     }
-}

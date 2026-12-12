@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class PreprocessorGuards
     {
@@ -35,4 +35,3 @@ namespace CommandLine.Core
                         : Enumerable.Empty<Error>();
         }
     }
-}

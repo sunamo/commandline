@@ -1,6 +1,6 @@
 using System;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class NameExtensions
     {
@@ -29,4 +29,3 @@ namespace CommandLine.Core
             }
         }
     }
-}

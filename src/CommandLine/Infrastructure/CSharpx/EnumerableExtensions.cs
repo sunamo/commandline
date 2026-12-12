@@ -1,4 +1,3 @@
-using IdentityModel;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -8,7 +7,7 @@ using System.Linq;
 using System.Text;
 using LinqEnumerable = System.Linq.Enumerable;
 
-namespace CSharpx
+namespace CSharpx;
 
     static class EnumerableExtensions
     {
@@ -447,11 +446,10 @@ namespace CSharpx
         public static IEnumerable<string> FlattenOnce(this IEnumerable<string> source)
         {
             foreach (var element in source) {
-                var parts = elementSH.Split();
+                var parts = element.Split();
                 foreach (var part in parts) {
                     yield return part;
                 }
             }
         }
     }
-}

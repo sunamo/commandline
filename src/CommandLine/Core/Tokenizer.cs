@@ -6,7 +6,7 @@ using CSharpx;
 using RailwaySharp.ErrorHandling;
 using System.Text.RegularExpressions;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class Tokenizer
     {
@@ -67,7 +67,7 @@ namespace CommandLine.Core
 
             var exploded = tokens.Select((t, i) =>
                         replaces.FirstOrDefault(x => x.Item1 == i).ToMaybe()
-                            .MapValueOrDefault(r => t.TextSH.Split(r.Item2).Select(Token.Value),
+                            .MapValueOrDefault(r => t.Text.Split(r.Item2).Select(Token.Value),
                                 Enumerable.Empty<Token>().Concat(new[] { t })));
 
             var flattened = exploded.SelectMany(x => x);
@@ -203,4 +203,3 @@ namespace CommandLine.Core
             }
         }
     }
-}

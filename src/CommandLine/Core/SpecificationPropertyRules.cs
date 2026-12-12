@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace CommandLine.Core
+namespace CommandLine.Core;
 
     static class SpecificationPropertyRules
     {
@@ -210,4 +210,3 @@ namespace CommandLine.Core
             return true;
         }
     }
-}
